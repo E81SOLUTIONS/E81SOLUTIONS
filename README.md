@@ -94,6 +94,8 @@ Android and iOS apps, web systems and AI integration. 20 years in IT, based in W
 
 ## Free tools
 
+**[Easy profile for GitHub](https://e81solutions.github.io/easy-github-profile/)**: make a page like this one by answering one simple question at a time, with a guide that shows where to click to put it online. No coding. In English, Portuguese and Spanish. [Source code](https://github.com/E81SOLUTIONS/easy-github-profile).
+
 **[Handy bookmarklets](https://e81solutions.github.io/handy-bookmarklets/)**: ten one-click tools for your bookmarks bar. Speed up a video, darken a page, clean a link, save a table as a spreadsheet and more. No extension to install and no account. [Source code](https://github.com/E81SOLUTIONS/handy-bookmarklets)
 
 **[Windows 11 maintenance script](https://github.com/E81SOLUTIONS/windows11)**: PowerShell script that updates apps and repairs system files in one go.
