@@ -73,20 +73,20 @@ Android and iOS apps, web systems and AI integration. 20 years in IT, based in W
 <tr>
 <td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip256.app"><img src="assets/com.bip256.app.png" width="72" alt="BiP"></a><br><b>BiP</b><br><sub>Social network</sub></td>
 <td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=br.com.idlock.twa"><img src="assets/br.com.idlock.twa.png" width="72" alt="iDLOCK"></a><br><b>iDLOCK</b><br><sub>2FA authenticator</sub></td>
-<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip.ia"><img src="assets/com.bip.ia.png" width="72" alt="BiP AI"></a><br><b>BiP AI</b><br><sub>Offline AI assistant</sub></td>
-<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip256.english"><img src="assets/com.bip256.english.png" width="72" alt="BiP English"></a><br><b>BiP English</b><br><sub>Course, A1 to C2</sub></td>
-</tr>
-<tr>
-<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=uk.lifeuktest.app"><img src="assets/uk.lifeuktest.app.png" width="72" alt="Life in the UK"></a><br><b>Life in the UK</b><br><sub>Citizenship test prep</sub></td>
-<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip.pdf"><img src="assets/com.bip.pdf.png" width="72" alt="BiP PDF"></a><br><b>BiP PDF</b><br><sub>Editor and converter</sub></td>
-<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip.scanner"><img src="assets/com.bip.scanner.png" width="72" alt="BiP Scanner"></a><br><b>BiP Scanner</b><br><sub>Documents to PDF</sub></td>
-<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip.raw"><img src="assets/com.bip.raw.png" width="72" alt="BiP RAW"></a><br><b>BiP RAW</b><br><sub>RAW photo editor</sub></td>
+<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip.galeria"><img src="assets/com.bip.galeria.png" width="72" alt="BiP Gallery"></a><br><b>BiP Gallery</b><br><sub>Photos and videos</sub></td>
+<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip.clima"><img src="assets/com.bip.clima.png" width="72" alt="BiP Weather"></a><br><b>BiP Weather</b><br><sub>Forecast and alerts</sub></td>
 </tr>
 <tr>
 <td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip.player"><img src="assets/com.bip.player.png" width="72" alt="BiP Player"></a><br><b>BiP Player</b><br><sub>Offline music and EQ</sub></td>
 <td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip.terminal"><img src="assets/com.bip.terminal.png" width="72" alt="BiP Terminal"></a><br><b>BiP Terminal</b><br><sub>SSH client</sub></td>
-<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip.clima"><img src="assets/com.bip.clima.png" width="72" alt="BiP Weather"></a><br><b>BiP Weather</b><br><sub>Forecast and alerts</sub></td>
-<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip256.jogos"><img src="assets/com.bip256.jogos.png" width="72" alt="BiP Games"></a><br><b>BiP Games</b><br><sub>Chess and cards</sub></td>
+<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip.ftp"><img src="assets/com.bip.ftp.png" width="72" alt="BiP FTP"></a><br><b>BiP FTP</b><br><sub>FTP server, SFTP client</sub></td>
+<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip.fotografo"><img src="assets/com.bip.fotografo.png" width="72" alt="BiP Photographer"></a><br><b>BiP Photographer</b><br><sub>Poses and photo guide</sub></td>
+</tr>
+<tr>
+<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=uk.lifeuktest.app"><img src="assets/uk.lifeuktest.app.png" width="72" alt="Life in the UK"></a><br><b>Life in the UK</b><br><sub>Citizenship test prep</sub></td>
+<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip.ia"><img src="assets/com.bip.ia.png" width="72" alt="BiP AI"></a><br><b>BiP AI</b><br><sub>Offline AI assistant</sub></td>
+<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip256.english"><img src="assets/com.bip256.english.png" width="72" alt="BiP English"></a><br><b>BiP English</b><br><sub>Course, A1 to C2</sub></td>
+<td align="center" width="205"><a href="https://play.google.com/store/apps/details?id=com.bip.pdf"><img src="assets/com.bip.pdf.png" width="72" alt="BiP PDF"></a><br><b>BiP PDF</b><br><sub>Editor and converter</sub></td>
 </tr>
 </table>
 
