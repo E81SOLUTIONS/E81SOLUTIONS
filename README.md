@@ -92,6 +92,12 @@ Android and iOS apps, web systems and AI integration. 20 years in IT, based in W
 
 <p align="center"><a href="https://play.google.com/store/apps/dev?id=5040283511661464589"><b>See all apps on Google Play</b></a></p>
 
+## Free tools
+
+**[Handy bookmarklets](https://e81solutions.github.io/handy-bookmarklets/)**: ten one-click tools for your bookmarks bar. Speed up a video, darken a page, clean a link, save a table as a spreadsheet and more. No extension to install and no account. [Source code](https://github.com/E81SOLUTIONS/handy-bookmarklets)
+
+**[Windows 11 maintenance script](https://github.com/E81SOLUTIONS/windows11)**: PowerShell script that updates apps and repairs system files in one go.
+
 ## Web platforms
 
 | Platform | What it does |
